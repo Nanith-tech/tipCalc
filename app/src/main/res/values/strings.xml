@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">tipCalc</string>
+    <string name="total">Total</string>
+    <string name="_24">24%</string>
+</resources>
